@@ -1,0 +1,14 @@
+.env
+.venv/
+.idea/
+__pycache__/
+*.pyc
+.env.*
+!.env.example
+data/uploads/
+deploy/logs/
+graph/logs/
+*.tar.gz
+~$*
+**/originals/
+**/raw_images/
